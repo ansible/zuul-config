@@ -42,8 +42,30 @@
 - project:
     name: ansible-collections/ansible.snmp
     templates:
+      - system-required
+      - publish-to-galaxy
       - publish-to-automation-hub
-      - publish-to-galaxy-3pci
+
+- project:
+    name: ansible-collections/ansible.yang
+    templates:
+      - system-required
+      - publish-to-galaxy
+      - publish-to-automation-hub
+
+- project:
+    name: ansible-collections/ansible.security
+    templates:
+      - system-required
+      - publish-to-galaxy
+      - publish-to-automation-hub
+
+- project:
+    name: ansible-collections/ansible.scm
+    templates:
+      - system-required
+      - publish-to-galaxy
+      - publish-to-automation-hub
 
 - project:
     name: ansible-collections/hetzner.hcloud
