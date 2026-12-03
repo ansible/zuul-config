@@ -258,6 +258,14 @@
       - publish-to-automation-hub
 
 - project:
+    name: github.com/ansible-collections/ansible.proxmox
+    default-branch: main
+    templates:
+      - system-required
+      - publish-to-galaxy
+      - publish-to-automation-hub
+
+- project:
     name: github.com/ansible-collections/skydive
     merge-mode: squash-merge
     templates:
