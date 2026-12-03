@@ -552,3 +552,14 @@
       - system-required
       - publish-to-galaxy
       - publish-to-automation-hub
+
+- project:
+    name: openshift/evpn-gateway-appliance
+    default-branch: main
+    templates:
+      - publish-to-automation-hub
+    release:
+      jobs:
+        - release-ansible-collection-automation-hub:
+            vars:
+              ansible_galaxy_collection_source_path: ansible
