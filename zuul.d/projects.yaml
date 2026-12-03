@@ -466,6 +466,7 @@
 - project:
     name: ansible/molecule
     default-branch: main
+    merge-mode: squash-merge
     templates:
       - publish-to-galaxy
     release:
