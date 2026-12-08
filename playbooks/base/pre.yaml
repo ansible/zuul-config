@@ -69,9 +69,9 @@
             zuul_ssh_key_algorithm: ecdsa
             zuul_ssh_key_size: 521
       when: "ansible_connection != 'kubectl'"
-    - block:
-        - include_role: name=remove-zuul-sshkey
-      run_once: true
-      when: "ansible_connection == 'kubectl'"
     - import_role: name=ensure-output-dirs
       when: ansible_user_dir is defined
+
+- hosts: localhost
+  roles:
+    - remove-zuul-sshkey
