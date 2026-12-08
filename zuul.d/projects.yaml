@@ -594,3 +594,83 @@
       - system-required
       - publish-to-galaxy
       - publish-to-automation-hub
+
+- project:
+    name: ansible-automation-platform/network.healthchecks
+    default-branch: main
+    merge-mode: squash-merge
+    templates:
+      - system-required
+      - publish-to-automation-hub
+
+- project:
+    name: ansible-automation-platform/network.inventory_reports
+    default-branch: main
+    merge-mode: squash-merge
+    templates:
+      - system-required
+      - publish-to-automation-hub
+
+- project:
+    name: redhat-cop/network.acls
+    default-branch: main
+    merge-mode: squash-merge
+    templates:
+      - system-required
+      - publish-to-automation-hub
+
+- project:
+    name: redhat-cop/network.backup
+    default-branch: main
+    merge-mode: squash-merge
+    templates:
+      - system-required
+      - publish-to-automation-hub
+
+- project:
+    name: redhat-cop/network.base
+    default-branch: main
+    merge-mode: squash-merge
+    templates:
+      - system-required
+      - publish-to-automation-hub
+
+- project:
+    name: redhat-cop/network.bgp
+    default-branch: main
+    merge-mode: squash-merge
+    templates:
+      - system-required
+      - publish-to-automation-hub
+
+- project:
+    name: redhat-cop/network.interfaces
+    default-branch: main
+    merge-mode: squash-merge
+    templates:
+      - system-required
+      - publish-to-automation-hub
+
+- project:
+    name: redhat-cop/network.ospf
+    default-branch: main
+    merge-mode: squash-merge
+    templates:
+      - system-required
+      - publish-to-automation-hub
+
+- project:
+    name: redhat-cop/network.telemetry
+    default-branch: main
+    merge-mode: squash-merge
+    templates:
+      - system-required
+      - publish-to-automation-hub
+
+- project:
+    name: redhat-cop/network.vpn
+    default-branch: main
+    merge-mode: squash-merge
+    templates:
+      - system-required
+      - publish-to-automation-hub
