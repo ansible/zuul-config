@@ -3,6 +3,6 @@
   # The master key has a filename, all others (e.g., per-project keys)
   # have "(stdin)" as a comment.
   sshagent_remove_keys:
-    remove: '^(?!\(stdin\)).*'
+    remove: '^(?!(\(stdin\)|zuul-build-sshkey)).*'
   delegate_to: localhost
   run_once: true
