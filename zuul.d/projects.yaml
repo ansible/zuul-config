@@ -607,22 +607,6 @@
               ansible_galaxy_collection_source_path: ansible
 
 - project:
-    name: ansible-automation-platform/network.healthchecks
-    default-branch: main
-    merge-mode: squash-merge
-    templates:
-      - system-required
-      - publish-to-automation-hub
-
-- project:
-    name: ansible-automation-platform/network.inventory_reports
-    default-branch: main
-    merge-mode: squash-merge
-    templates:
-      - system-required
-      - publish-to-automation-hub
-
-- project:
     name: redhat-cop/network.acls
     default-branch: main
     merge-mode: squash-merge
