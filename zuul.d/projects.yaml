@@ -499,11 +499,22 @@
     merge-mode: squash-merge
     templates:
       - publish-to-galaxy
-    release:
+    vars:
+      ansible_galaxy_collection_source_path: community.molecule
+    check:
       jobs:
-        - release-ansible-collection-galaxy:
-            vars:
-              ansible_galaxy_collection_source_path: community.molecule
+        - build-ansible-collection:
+            run: playbooks/ansible-collection/run-check.yaml
+            roles:
+              - zuul: ansible/zuul-config
+                name: zuul-config-collection-roles
+    gate:
+      jobs:
+        - build-ansible-collection:
+            run: playbooks/ansible-collection/run-check.yaml
+            roles:
+              - zuul: ansible/zuul-config
+                name: zuul-config-collection-roles
 
 - project:
     name: redhat-cop/eda_configuration
