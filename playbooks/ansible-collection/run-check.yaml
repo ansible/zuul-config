@@ -1,0 +1,17 @@
+---
+- hosts: controller
+  vars:
+    collection_artifact_directory: "{{ ansible_user_dir }}/zuul-output/artifacts"
+  tasks:
+    - name: Create the collection artifact directory
+      ansible.builtin.file:
+        path: "{{ collection_artifact_directory }}"
+        state: directory
+
+    - name: Build the project's collection
+      ansible.builtin.include_role:
+        name: build-ansible-collection
+      vars:
+        ansible_galaxy_executable: /usr/bin/ansible-galaxy
+        ansible_galaxy_output_path: "{{ collection_artifact_directory }}"
+        zuul_work_dir: "{{ ansible_user_dir }}/{{ zuul.project.src_dir }}"
